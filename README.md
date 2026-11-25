@@ -6,6 +6,26 @@ Many of these functions originated in day-to-day systems administration and late
 
 The repository contains both historical Windows PowerShell utilities and newer code written for PowerShell 7+. Modernized functions are documented with their own compatibility requirements and, where appropriate, automated tests.
 
+## Try one standalone function
+
+From the repository root, in PowerShell 7.1 or later:
+
+```powershell
+# Load the logging implementation and collect one entry in memory.
+. ./New-LogEntry/New-LogEntry.ps1
+
+New-LogEntry -LogMessage 'Daily report started' -BufferOnly
+New-LogEntry -GetBuffer
+New-LogEntry -ClearBuffer
+```
+
+The buffer returns one timestamped `INFO` entry; the final command clears it.
+This example does not create a log file or import the IT-ToolBox module.
+
+| Scope | Requirements | Verification |
+| --- | --- | --- |
+| Standalone functions; compatibility varies by function | The logger example supports PowerShell 7.1+ on Windows, Linux and macOS; other implementations have their own requirements | See each function's tests and compatibility notes; there is no single release version for the whole collection |
+
 ## Modernized functions
 
 ### New-LogEntry
