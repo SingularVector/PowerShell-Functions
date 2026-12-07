@@ -1,10 +1,21 @@
 # PowerShell-Functions
 
-A collection of reusable PowerShell functions developed to solve practical infrastructure and automation problems.
+Standalone PowerShell functions and task-specific scripts for systems administration and automation. Each utility can document its own requirements, usage and examples.
 
-Many of these functions originated in day-to-day systems administration and later became part of larger PowerShell modules. They remain available here as standalone implementations so individual functions can be reviewed, reused, or adapted without importing an entire module.
+## Find your way around
 
-The repository contains both historical Windows PowerShell utilities and newer code written for PowerShell 7+. Modernized functions are documented with their own compatibility requirements and, where appropriate, automated tests.
+| What you need | Where to look |
+| --- | --- |
+| A reusable PowerShell function | [Standalone functions](#standalone-functions) and [modernized functions](#modernized-functions) |
+| A script or sample from a SingularVector article | [Article companion scripts](#article-companion-scripts) |
+| Compatibility, behaviour and migration notes | [docs/](./docs/) |
+| Test suites and setup helpers | [Tests/](./Tests/) and [scripts/](./scripts/) |
+
+## Article companion scripts
+
+New task-specific scripts and runnable article samples go in `utilities/<CommandName>/`. Each utility gets a short README with a runnable example and its PowerShell requirements. Keep any small sample inputs alongside the script. Use synthetic data in the samples.
+
+Link from the article to the utility's GitHub folder. When an article needs to reproduce a specific version, link to the folder at that commit. Existing function paths are public entry points and stay where readers and current callers expect them.
 
 ## Try one standalone function
 
