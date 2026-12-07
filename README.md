@@ -17,6 +17,8 @@ New task-specific scripts and runnable article samples go in `utilities/<Command
 
 Link from the article to the utility's GitHub folder. When an article needs to reproduce a specific version, link to the folder at that commit. Existing function paths are public entry points and stay where readers and current callers expect them.
 
+- [Compare-CsvByKey](./utilities/Compare-CsvByKey/) — identify added and removed records and see which fields changed between two CSV exports.
+
 ## Try one standalone function
 
 From the repository root, in PowerShell 7.1 or later:
